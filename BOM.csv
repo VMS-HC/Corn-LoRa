@@ -1,0 +1,33 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Id,Designator,Footprint,Supplier and ref always digikey enless noted
+12MHz,Part,1,0.88,0.88,https://www.digikey.com/en/products/detail/abracon-llc/ABM8G-12-000MHZ-B4Y-T/2218029?s=N4IgTCBcDaIIICECyAOA4gWgIxgHQAZCkAJALQwQBYBNDAFRAF0BfIA,,Grant,,1,Y2,Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm,535-10283-2-ND
+RESET,Part,1,0.25,0.25,https://www.digikey.com/en/products/detail/littelfuse-c-k/PTS636SK25SMTR-LFS/10071735?s=N4IgTCBcDaIAoBUDKA2AzCpBpMBWJAsggEoAyAYkiALoC%2BQA,,Grant,,3,SW2,SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS,CKN12322-2-ND
+27.4,Part,2,0.10,0.20,https://www.digikey.com/en/products/detail/vishay-dale/CRCW040227R4FKED/1177827?s=N4IgTCBcDaIMICU4HUAMAWVYwHYHoDEBpAUQBEQBdAXyA,,Grant,,4,"R4,R5",R_0402_1005Metric,541-27.4LTR-ND
+3.3pF,Part,3,0.10,0.30,https://www.digikey.com/en/products/detail/yageo/CC0402BRNPO9BN3R3/5195030?s=N4IgTCBcDaIMJwAwBZFgEICUByAFA8gJzrYDMmpIAugL5A,,Grant,,5,"C5,C12,C7",C_0402_1005Metric,311-1621-2-ND
+100nF,Part,13,0.65,8.45,https://www.digikey.com/en/products/detail/kemet/C0402C104J4RACTU/2196229,,Grant,,6,"C26,C22,C14,C8,C13,C18,C27,C19,C20,C6,C21,C23,C17",C_0402_1005Metric,399-C0402C104J4RACTUTR-ND
+10K,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/RC0402FR-0710KL/726523?s=N4IgTCBcDaIEoGEAMAWJYBicC0SDsAjEgNIAyIAugL5A,,Grant,,7,R3,R_0402_1005Metric,311-10.0KLRTR-ND
+10uF,Part,2,0.17,0.34,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05A106MP5NUNC/3887108,,Grant,,8,"C25,C24",C_0402_1005Metric,1276-CL05A106MP5NUNCTR-ND
+SX1262IMLTRT,Part,1,9.04,9.04,https://www.digikey.com/en/products/detail/semtech-corporation/SX1262IMLTRT/8564369?s=N4IgTCBcDaIMoA0CMYBsYCSBZAMgFQCU8QBdAXyA,,Grant,,9,U2,QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,SX1262IMLTRTTR-ND
+USB_C_Receptacle_USB2.0_16P,Part,1,0.80,0.80,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441?s=N4IgTCBcDaIMIBUAEBVAygIQCwEYAMArALQDiAYkQIIgC6AvkA,,Grant,,10,J1,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,2073-USB4105-GF-ATR-ND
+1K,Part,2,0.10,0.20,https://www.digikey.com/en/products/detail/yageo/RC0402FR-071KL/726513?s=N4IgTCBcDaIEoGEAMAWJYBicC0SDsAjANIAyIAugL5A,,Grant,,11,"R2,R6",R_0402_1005Metric,311-1.00KLRTR-ND
+15uH,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/tdk/MLZ2012M150WT000/2465154?s=N4IgTCBcDaILIBkBaYAMBGMd0FZUHUAVVEkAXQF8g,,Grant,,22,L3,L_0805_2012Metric_Pad1.15x1.40mm_HandSolder,445-6397-2-ND
+5.1K,Part,2,0.10,0.20,https://www.digikey.com/en/products/detail/yageo/RC0402FR-075K1L/726624?s=N4IgTCBcDaIEoGEAMAWJYBicC0SDsArANICMAMiALoC%2BQA,,Grant,,13,"R9,R8",R_0402_1005Metric,311-5.10KLRTR-ND
+1uF,Part,2,0.11,0.22,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05A105KO5NNNC/3886725?s=N4IgTCBcDaIMIBkAMBWAggRlQaQPIoDki4QBdAXyA,,Grant,,14,"C16,C15",C_0402_1005Metric,1276-1067-2-ND
+W25Q128JVS,Part,1,5.99,5.99,https://www.digikey.com/en/products/detail/winbond-electronics/W25Q128JVSIQ/5803943?s=N4IgTCBcDaIOpgKwEUCMYAcApAagZQElkQBdAXyA,,Grant,,15,U3,SOIC-8_5.3x5.3mm_P1.27mm,W25Q128JVSIQ-ND
+AP2112K-3.3,Part,1,0.29,0.29,https://www.digikey.com/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746?s=N4IgTCBcDaIIIAUwEZlgNIFoDMA6bAKgEoDiyIAugL5A,,Grant,,16,U5,SOT-23-5,AP2112K-3.3TRG1DITR-ND
+PE4259,Part,1,1.00,1.00,https://www.digikey.com/en/products/detail/psemi/4259-63/2614473?s=N4IgTCBcDaIAoFEAsYCsBOAtANgMwgF0BfIA,,Grant,,17,U1,SOT-363_SC-70-6,1046-1011-2-ND
+15pF,Part,2,0.14,0.28,https://www.digikey.com/en/products/detail/murata-electronics/GJM1555C1H150FB01D/2592855?s=N4IgTCBcDaIOICkCyBGArBgwigEugDAGIBC%2BKAIiALoC%2BQA,,Grant,,18,"C11,C10",C_0402_1005Metric,490-11191-2-ND
+47nF,Part,2,2.98,5.96,https://www.digikey.com/en/products/detail/knowles-novacap/0402BW105K160NGT/7304075,,Grant,,19,"C1,C2",C_0402_1005Metric,1763-1163-2-ND
+BLM15AX102SN1D,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/murata-electronics/BLM15AX102SN1D/2256877?s=N4IgTCBcDaIEIBkCyBGArAQQBooAxgGUA5FAERAF0BfIA,,Grant,,20,FB1,L_0402_1005Metric,490-5442-2-ND
+0900FM15K0039,Part,1,0.49,0.49,https://www.digikey.com/en/products/detail/johanson-technology-inc/0900FM15K0039001E/16639329?s=N4IgTCBcDaIAwE45wGIFkCMBWA0sgzEnBgKIgC6AvkA,,Grant,,21,FL1,Balun_Johanson_0900FM15K0039,712-0900FM15K0039001ETR-ND
+1nF,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B102KB5NNNC/3886690?s=N4IgTCBcDaIMIBkAMBWAQgRiWA0mlAckXCALoC%2BQA,,Grant,,22,C3,C_0402_1005Metric,1276-1032-2-ND
+RP2040,Part,1,0.76,0.76,https://www.digikey.com/en/products/detail/raspberry-pi/SC0914-13/14306010?s=N4IgTCBcDaIEoAUwAYAsyQF0C%2BQ,,Grant,,23,U4,QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,2648-SC0914(13)TR-ND
+BOOTSEL,Part,1,0.25,0.25,https://www.lcsc.com/product-detail/C2689642.html?s_z=n_q_C2689642&globalKeyword=C2689642,,Grant,,24,SW1,SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS,CKN12322-2-ND
+9.1nH,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/murata-electronics/LQG15HS9N1J02D/2594223?s=N4IgTCBcDaIDIEUDiBGArACQMoE4ByKAUgAxgAiIAugL5A,,Grant,,25,L2,L_0402_1005Metric,490-8390-2-ND
+32MHz,Part,1,0.93,0.93,https://www.digikey.com/en/products/detail/abracon-llc/ABM8G-32-000MHZ-B4Y-T/2218048?s=N4IgjCBcoCwGxVAYygMwIYBsDOBTANCAPZQDa4ADAJxwwgC6hADgC5QgDKLATgJYB2AcxABfQgCYwAVgqIQKSBhwFiZEAGZxAAgCyACQBeDZm0ggAqv14sA8qh2502AK7dcosSHFqAwtwCe2CxYDCJAA,,Grant,,26,Y1,Crystal_SMD_3225-4Pin_3.2x2.5mm,535-10302-2-ND
+100,Part,1,0.41,0.41,https://www.digikey.com/en/products/detail/yageo/AR0402JR-07100RL/17007745,,Grant,,27,R1,R_0402_1005Metric,13-AR0402JR-07100RLTR-ND
+39pF,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/CC0402JRNPO9BN390/302743?s=N4IgTCBcDaIMJwAwBZFgFICUByAFA8gJwBC2AzIYiALoC%2BQA,,Grant,,28,C4,C_0402_1005Metric,311-1009-2-ND
+470nF,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05A474KP5NNNC/3886831?s=N4IgTCBcDaIMIBkAMBWAggFgOwYNIAUUA5EuEAXQF8g,,Grant,,29,C9,C_0402_1005Metric,1276-1173-2-ND
+Conn_Coaxial_Small,Part,1,1.52,1.52,https://www.digikey.com/en/products/detail/i-pex/20981-001E-02/22109065,,Grant,,30,J2,I-PEX 'MHF 7' Micro-Coax 45 GHz RF Receptacle,5378-20981-001E-02TR-ND
+Shipping Digikey,Shipping,1,8.49,8.49,,,Grant,,,,,
+PCB,PCB,1,21.80,21.80,https://oshpark.com/uploads/sZ1YAREB,,Grant,,,,,
+Total,,,,69.75,,,,,,,,

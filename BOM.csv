@@ -30,4 +30,5 @@ BOOTSEL,Part,1,0.25,0.25,https://www.lcsc.com/product-detail/C2689642.html?s_z=n
 Conn_Coaxial_Small,Part,1,1.52,1.52,https://www.digikey.com/en/products/detail/i-pex/20981-001E-02/22109065,,Grant,,30,J2,I-PEX 'MHF 7' Micro-Coax 45 GHz RF Receptacle,5378-20981-001E-02TR-ND
 Shipping Digikey,Shipping,1,8.49,8.49,,,Grant,,,,,
 PCB,PCB,1,21.80,21.80,https://oshpark.com/uploads/sZ1YAREB,,Grant,,,,,
-Total,,,,69.75,,,,,,,,
+Stencil,PCB,1,11.81,11.81,https://www.oshstencils.com/#,,Grant,,,,,
+Total,,,,81.56,,,,,,,,
